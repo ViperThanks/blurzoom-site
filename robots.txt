@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://viperthanks.github.io/blurzoom-site/sitemap.xml
